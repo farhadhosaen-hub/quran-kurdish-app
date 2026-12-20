@@ -1,0 +1,17 @@
+{
+  "name": "قورئانی پیرۆز",
+  "short_name": "قورئانی پیرۆز",
+  "start_url": "/quran-kurdish-app/",
+  "scope": "/quran-kurdish-app/",
+  "display": "standalone",
+  "theme_color": "#0F5132",
+  "background_color": "#FAF6EE",
+  "icons": [
+    {
+      "src": "/quran-kurdish-app/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
